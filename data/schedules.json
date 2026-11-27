@@ -844,6 +844,21 @@
     "priceWon": 644720000
   },
   {
+    "id": "B5FD2D3D-95A2-5C96-92D9-B6A2E81ED87E",
+    "title": "[무순위] 청량리 롯데캐슬 하이루체 · 청약 접수",
+    "category": "부동산",
+    "date": "2026-12-02T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 동대문구 청량리동 199번지 일원 | 총 1세대 | 분양가 8.2억 | 1순위 12/2(수) → 당첨발표 12/7(월) → 계약 12/10(목) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-11-27T02:35:53Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%AD%EB%9F%89%EB%A6%AC+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%ED%95%98%EC%9D%B4%EB%A3%A8%EC%B2%B4+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8.2억",
+    "priceWon": 823830000
+  },
+  {
     "id": "F8C7AB47-13D6-5107-9E6F-7DAC9D4F9BBF",
     "title": "[일반분양] 경희궁 에피트 · 당첨자 발표",
     "category": "부동산",
@@ -857,6 +872,21 @@
     "searchURL": "https://search.naver.com/search.naver?query=%EA%B2%BD%ED%9D%AC%EA%B6%81+%EC%97%90%ED%94%BC%ED%8A%B8+%EC%B2%AD%EC%95%BD",
     "timeDetail": "분양가 11.8억~25.7억",
     "priceWon": 1182410000
+  },
+  {
+    "id": "0141DD1B-29D5-52E9-BCE7-5DCB88811AFF",
+    "title": "[무순위] 청량리 롯데캐슬 하이루체 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2026-12-07T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 동대문구 청량리동 199번지 일원 | 총 1세대 | 분양가 8.2억 | 1순위 12/2(수) → 당첨발표 12/7(월) → 계약 12/10(목) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-11-27T02:35:53Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%AD%EB%9F%89%EB%A6%AC+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%ED%95%98%EC%9D%B4%EB%A3%A8%EC%B2%B4+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8.2억",
+    "priceWon": 823830000
   },
   {
     "id": "020242CE-7BFF-54E2-B5B7-6A0AA7F44E5F",
