@@ -10,20 +10,6 @@
     "date": "2026-10-03T09:10:11Z"
   },
   {
-    "id": "1D3B22A7-0302-5CF8-92B1-CED6AF1BD9AE",
-    "title": "삼성전자 잠정실적 공시",
-    "category": "주식/금융",
-    "date": "2026-10-08T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "005930 | 연결재무제표기준영업(잠정)실적(공정공시) | DART 공시 원문 확인",
-    "source": "dart",
-    "createdAt": "2026-11-01T11:37:12Z",
-    "linkURL": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008800004",
-    "searchURL": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+%EC%9E%A0%EC%A0%95%EC%8B%A4%EC%A0%81",
-    "timeDetail": "공시 완료"
-  },
-  {
     "id": "E94FA97E-D292-5C67-B557-00118D973EB4",
     "title": "ASML 실적 발표",
     "category": "주식/금융",
@@ -225,34 +211,6 @@
     "linkURL": "https://finance.yahoo.com/quote/MSFT/",
     "searchURL": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8+%EC%8B%A4%EC%A0%81",
     "timeDetail": "발표 완료 · EPS 4.89 (+1.4% 상회)"
-  },
-  {
-    "id": "5600E441-2035-5A8D-9F10-F6F3EA9C24A9",
-    "title": "삼성전자 잠정실적 공시",
-    "category": "주식/금융",
-    "date": "2026-10-29T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "005930 | [기재정정]연결재무제표기준영업(잠정)실적(공정공시) | DART 공시 원문 확인",
-    "source": "dart",
-    "createdAt": "2026-11-01T11:37:11Z",
-    "linkURL": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800099",
-    "searchURL": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+%EC%9E%A0%EC%A0%95%EC%8B%A4%EC%A0%81",
-    "timeDetail": "공시 완료"
-  },
-  {
-    "id": "2F551C71-91AF-5807-AE17-DF261DEC43A6",
-    "title": "삼성전자 잠정실적 공시",
-    "category": "주식/금융",
-    "date": "2026-10-29T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "005930 | 연결재무제표기준영업(잠정)실적(공정공시) | DART 공시 원문 확인",
-    "source": "dart",
-    "createdAt": "2026-11-01T11:37:11Z",
-    "linkURL": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800087",
-    "searchURL": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+%EC%9E%A0%EC%A0%95%EC%8B%A4%EC%A0%81",
-    "timeDetail": "공시 완료"
   },
   {
     "id": "E5CC9529-993E-56F2-B456-5A7A4693F3A5",
