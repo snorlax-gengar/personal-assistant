@@ -24,19 +24,6 @@
     "timeDetail": "발표 완료 · EPS 12.93 (+17.1% 상회)"
   },
   {
-    "id": "F6BD35D2-F64D-532E-B32E-29F57ACF2D84",
-    "title": "SK하이닉스 IR 개최 공시",
-    "category": "주식/금융",
-    "date": "2026-10-14T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "000660 | 기업설명회(IR)개최(안내공시) | 개최 일시는 공시 원문 확인",
-    "source": "dart",
-    "createdAt": "2026-12-02T15:54:06Z",
-    "linkURL": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014800385",
-    "timeDetail": "일시 원문 확인"
-  },
-  {
     "id": "A7152CAD-7A2B-55F3-B2A9-8BAC48D39A17",
     "title": "TSMC 실적 발표",
     "category": "주식/금융",
@@ -182,19 +169,6 @@
     "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%8D%95%EA%B0%95%EC%9D%BC%EC%A7%80%EA%B5%AC+3%EB%8B%A8%EC%A7%80+%ED%86%A0%EC%A7%80%EC%9E%84%EB%8C%80%EB%B6%80%28%EB%B3%B8%EC%B2%AD%EC%95%BD%29+%EC%B2%AD%EC%95%BD",
     "timeDetail": "~11/4(수) · 분양가 3억~3.9억",
     "priceWon": 295670000
-  },
-  {
-    "id": "030C7124-55D8-5E0A-B93E-3078FF35123E",
-    "title": "SK하이닉스 IR 개최 공시",
-    "category": "주식/금융",
-    "date": "2026-10-28T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "000660 | [기재정정]기업설명회(IR)개최(안내공시) | 개최 일시는 공시 원문 확인",
-    "source": "dart",
-    "createdAt": "2026-12-02T15:54:05Z",
-    "linkURL": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800052",
-    "timeDetail": "일시 원문 확인"
   },
   {
     "id": "29D4203A-4C43-5439-9531-D4B8A0CE5454",
@@ -485,19 +459,6 @@
     "timeDetail": "접수마감"
   },
   {
-    "id": "87D80DB1-CBE9-5B37-807D-1883B4C54B3D",
-    "title": "삼성전자 IR 개최 공시",
-    "category": "주식/금융",
-    "date": "2026-11-13T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "005930 | 기업설명회(IR)개최(안내공시) | 개최 일시는 공시 원문 확인",
-    "source": "dart",
-    "createdAt": "2026-11-14T00:36:58Z",
-    "linkURL": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801115",
-    "timeDetail": "일시 원문 확인"
-  },
-  {
     "id": "09516073-7D16-5A95-83CF-3BAC75CF2E99",
     "title": "[무순위] 오남역 서희스타힐스 여의재 3단지 (조합원 취소분) · 당첨자 발표",
     "category": "부동산",
@@ -617,6 +578,20 @@
     "timeDetail": "발표 완료 · EPS 2.68 (+6.1% 상회)"
   },
   {
+    "id": "87D80DB1-CBE9-5B37-807D-1883B4C54B3D",
+    "title": "삼성전자 실적 발표 (IR·컨퍼런스콜)",
+    "category": "주식/금융",
+    "date": "2026-11-18T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "005930 | 기업설명회(IR)개최(안내공시) (공시일 11/13(금)) | 시간·방식은 공시 원문 확인",
+    "source": "dart",
+    "createdAt": "2026-11-14T00:36:58Z",
+    "linkURL": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801115",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+%EC%8B%A4%EC%A0%81+%EB%B0%9C%ED%91%9C",
+    "timeDetail": "IR 개최"
+  },
+  {
     "id": "0A4985CA-C715-5C66-AF5B-5BB9BE70728E",
     "title": "[신혼희망타운] 남양주왕숙 A-2블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고 · 당첨자 발표",
     "category": "부동산",
@@ -630,6 +605,51 @@
     "searchURL": "https://search.naver.com/search.naver?query=%EB%82%A8%EC%96%91%EC%A3%BC%EC%99%95%EC%88%99+A-2%EB%B8%94%EB%A1%9D+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%28%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%29+%EC%9E%94%EC%97%AC%EC%84%B8%EB%8C%80+%EC%B6%94%EA%B0%80%EC%9E%85%EC%A3%BC%EC%9E%90%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0+%EC%B2%AD%EC%95%BD",
     "timeDetail": "분양가 3.5억~4.2억",
     "priceWon": 352760000
+  },
+  {
+    "id": "2B282AEE-3562-5C86-BBAF-AF9AD32D73F0",
+    "title": "[무순위] 청계 노르웨이숲(14차) · 당첨자 발표",
+    "category": "부동산",
+    "date": "2026-11-20T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 중구 황학동 1756번지 일원 | 총 6세대 | 분양가 7.4억 | 1순위 11/16(월)~11/17(화) → 당첨발표 11/20(금) → 계약 11/23(월)~11/25(수) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-02T17:57:30Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910290&pblancNo=2026910290",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%AD%EA%B3%84+%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%EC%88%B2%2814%EC%B0%A8%29+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 7.4억",
+    "priceWon": 738260000
+  },
+  {
+    "id": "023BDEF4-C2B8-56A7-8B19-77D4C41840AA",
+    "title": "[무순위] 잠실 래미안아이파크 · 청약 접수",
+    "category": "부동산",
+    "date": "2026-11-23T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 송파구 신천동 20-4번지 일대(잠실진주주택재건축정비사업) | 총 3세대 | 분양가 11.1억~18.6억 | 특별공급 11/23(월) → 1순위 11/23(월)~11/24(화) → 당첨발표 11/27(금) → 계약 12/4(금) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-02T17:57:29Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930045&pblancNo=2026930045",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%9E%A0%EC%8B%A4+%EB%9E%98%EB%AF%B8%EC%95%88%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "~11/24(화) · 분양가 11.1억~18.6억",
+    "priceWon": 1105480000
+  },
+  {
+    "id": "C4C4181D-C53C-57EE-A188-B47D64AEBD7C",
+    "title": "[무순위] 잠실 래미안아이파크 · 특별공급 접수",
+    "category": "부동산",
+    "date": "2026-11-23T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 송파구 신천동 20-4번지 일대(잠실진주주택재건축정비사업) | 총 3세대 | 분양가 11.1억~18.6억 | 특별공급 11/23(월) → 1순위 11/23(월)~11/24(화) → 당첨발표 11/27(금) → 계약 12/4(금) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-02T17:57:29Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930045&pblancNo=2026930045",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%9E%A0%EC%8B%A4+%EB%9E%98%EB%AF%B8%EC%95%88%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 11.1억~18.6억",
+    "priceWon": 1105480000
   },
   {
     "id": "4B0CB967-167C-5725-B0DC-C6F3E5B45792",
@@ -707,6 +727,21 @@
     "priceWon": 1182410000
   },
   {
+    "id": "FCD6AD36-653C-53F8-8D53-58B547B21EA9",
+    "title": "[무순위] 잠실 래미안아이파크 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2026-11-27T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 송파구 신천동 20-4번지 일대(잠실진주주택재건축정비사업) | 총 3세대 | 분양가 11.1억~18.6억 | 특별공급 11/23(월) → 1순위 11/23(월)~11/24(화) → 당첨발표 11/27(금) → 계약 12/4(금) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-02T17:57:29Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930045&pblancNo=2026930045",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%9E%A0%EC%8B%A4+%EB%9E%98%EB%AF%B8%EC%95%88%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 11.1억~18.6억",
+    "priceWon": 1105480000
+  },
+  {
     "id": "86473D35-FF02-562C-A1E9-36C0E3AE2DBB",
     "title": "[공공분양] 왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택 · 특별공급 접수",
     "category": "부동산",
@@ -767,6 +802,21 @@
     "priceWon": 644720000
   },
   {
+    "id": "B5FD2D3D-95A2-5C96-92D9-B6A2E81ED87E",
+    "title": "[무순위] 청량리 롯데캐슬 하이루체 · 청약 접수",
+    "category": "부동산",
+    "date": "2026-12-02T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 동대문구 청량리동 199번지 일원 | 총 1세대 | 분양가 8.2억 | 1순위 12/2(수) → 당첨발표 12/7(월) → 계약 12/10(목) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-02T17:57:29Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%AD%EB%9F%89%EB%A6%AC+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%ED%95%98%EC%9D%B4%EB%A3%A8%EC%B2%B4+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8.2억",
+    "priceWon": 823830000
+  },
+  {
     "id": "F8C7AB47-13D6-5107-9E6F-7DAC9D4F9BBF",
     "title": "[일반분양] 경희궁 에피트 · 당첨자 발표",
     "category": "부동산",
@@ -780,6 +830,21 @@
     "searchURL": "https://search.naver.com/search.naver?query=%EA%B2%BD%ED%9D%AC%EA%B6%81+%EC%97%90%ED%94%BC%ED%8A%B8+%EC%B2%AD%EC%95%BD",
     "timeDetail": "분양가 11.8억~25.7억",
     "priceWon": 1182410000
+  },
+  {
+    "id": "0141DD1B-29D5-52E9-BCE7-5DCB88811AFF",
+    "title": "[무순위] 청량리 롯데캐슬 하이루체 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2026-12-07T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 동대문구 청량리동 199번지 일원 | 총 1세대 | 분양가 8.2억 | 1순위 12/2(수) → 당첨발표 12/7(월) → 계약 12/10(목) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-02T17:57:29Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%AD%EB%9F%89%EB%A6%AC+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%ED%95%98%EC%9D%B4%EB%A3%A8%EC%B2%B4+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8.2억",
+    "priceWon": 823830000
   },
   {
     "id": "020242CE-7BFF-54E2-B5B7-6A0AA7F44E5F",
