@@ -905,6 +905,36 @@
     "timeDetail": "공고중"
   },
   {
+    "id": "82ED494B-F0A7-5FB3-A390-A34797B71D25",
+    "title": "[일반분양] 서초 롯데캐슬 아트팰리스 · 특별공급 접수",
+    "category": "부동산",
+    "date": "2026-12-14T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 서초구 서초동 1448번지 | 총 146세대 | 분양가 8.8억~11.7억 | 투기과열·분양가상한제 | 특별공급 12/14(월) → 1순위 12/15(화) → 2순위 12/17(목) → 당첨발표 12/23(수) → 계약 1/4(월)~1/6(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-03T20:23:37Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%B4%88+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%EC%95%84%ED%8A%B8%ED%8C%B0%EB%A6%AC%EC%8A%A4+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8.8억~11.7억",
+    "priceWon": 883500000
+  },
+  {
+    "id": "931A21DC-F946-52D5-B8CF-895B407335A1",
+    "title": "[일반분양] 서초 롯데캐슬 아트팰리스 · 1순위 접수",
+    "category": "부동산",
+    "date": "2026-12-15T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 서초구 서초동 1448번지 | 총 146세대 | 분양가 8.8억~11.7억 | 투기과열·분양가상한제 | 특별공급 12/14(월) → 1순위 12/15(화) → 2순위 12/17(목) → 당첨발표 12/23(수) → 계약 1/4(월)~1/6(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-03T20:23:37Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%B4%88+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%EC%95%84%ED%8A%B8%ED%8C%B0%EB%A6%AC%EC%8A%A4+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8.8억~11.7억",
+    "priceWon": 883500000
+  },
+  {
     "id": "C17840DB-22CA-5314-9A0B-B9E52C293FD3",
     "title": "마이크론 실적 발표",
     "category": "주식/금융",
@@ -917,6 +947,21 @@
     "linkURL": "https://finance.yahoo.com/quote/MU/",
     "searchURL": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0+%EC%8B%A4%EC%A0%81",
     "timeDetail": "장 마감 후 (AMC) · 한국시간 다음날 새벽"
+  },
+  {
+    "id": "75FEFC15-0D31-5646-B50A-C3F88609B115",
+    "title": "[일반분양] 서초 롯데캐슬 아트팰리스 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2026-12-23T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 서초구 서초동 1448번지 | 총 146세대 | 분양가 8.8억~11.7억 | 투기과열·분양가상한제 | 특별공급 12/14(월) → 1순위 12/15(화) → 2순위 12/17(목) → 당첨발표 12/23(수) → 계약 1/4(월)~1/6(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-03T20:23:37Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%B4%88+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%EC%95%84%ED%8A%B8%ED%8C%B0%EB%A6%AC%EC%8A%A4+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8.8억~11.7억",
+    "priceWon": 883500000
   },
   {
     "id": "F7A445C0-1637-55EC-A35F-FF31C0C8CA13",
