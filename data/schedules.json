@@ -920,6 +920,36 @@
     "priceWon": 883500000
   },
   {
+    "id": "159E7FA8-A0B8-5719-BA16-ECCB166F4F1C",
+    "title": "[공공분양] 의정부법조타운지구 S1블록 공공분양주택 · 1순위 접수",
+    "category": "부동산",
+    "date": "2026-12-15T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록 | 총 354세대 | 분양가 4.5억~6.2억 | 분양가상한제 | 1순위 12/15(화)~12/16(수) → 2순위 12/17(목)~12/18(금) → 당첨발표 1/6(수) → 계약 3/25(목)~3/31(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-05T02:11:34Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EB%B2%95%EC%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S1%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "~12/16(수) · 분양가 4.5억~6.2억",
+    "priceWon": 447700000
+  },
+  {
+    "id": "A1A20571-B610-5E5E-9CE4-E31F9C98B4D2",
+    "title": "[공공분양] 의정부법조타운지구 S3블록 공공분양주택 · 1순위 접수",
+    "category": "부동산",
+    "date": "2026-12-15T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록 | 총 544세대 | 분양가 4.5억~5.9억 | 분양가상한제 | 1순위 12/15(화)~12/16(수) → 2순위 12/17(목)~12/18(금) → 당첨발표 1/5(화) → 계약 3/25(목)~3/31(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-05T02:11:35Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EB%B2%95%EC%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S3%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "~12/16(수) · 분양가 4.5억~5.9억",
+    "priceWon": 447940000
+  },
+  {
     "id": "931A21DC-F946-52D5-B8CF-895B407335A1",
     "title": "[일반분양] 서초 롯데캐슬 아트팰리스 · 1순위 접수",
     "category": "부동산",
@@ -990,6 +1020,36 @@
     "searchURL": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%B4%88+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%EC%95%84%ED%8A%B8%ED%8C%B0%EB%A6%AC%EC%8A%A4+%EC%B2%AD%EC%95%BD",
     "timeDetail": "분양가 8.8억~11.7억",
     "priceWon": 883500000
+  },
+  {
+    "id": "EE673E14-6F6A-5ABC-80DC-90EC63F19996",
+    "title": "[공공분양] 의정부법조타운지구 S3블록 공공분양주택 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2027-01-05T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록 | 총 544세대 | 분양가 4.5억~5.9억 | 분양가상한제 | 1순위 12/15(화)~12/16(수) → 2순위 12/17(목)~12/18(금) → 당첨발표 1/5(화) → 계약 3/25(목)~3/31(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-05T02:11:35Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EB%B2%95%EC%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S3%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 4.5억~5.9억",
+    "priceWon": 447940000
+  },
+  {
+    "id": "024D9E86-426E-581B-9F7A-81019D97C0AE",
+    "title": "[공공분양] 의정부법조타운지구 S1블록 공공분양주택 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2027-01-06T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록 | 총 354세대 | 분양가 4.5억~6.2억 | 분양가상한제 | 1순위 12/15(화)~12/16(수) → 2순위 12/17(목)~12/18(금) → 당첨발표 1/6(수) → 계약 3/25(목)~3/31(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-05T02:11:34Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EB%B2%95%EC%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S1%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 4.5억~6.2억",
+    "priceWon": 447700000
   },
   {
     "id": "F7A445C0-1637-55EC-A35F-FF31C0C8CA13",
