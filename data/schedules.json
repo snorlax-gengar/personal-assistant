@@ -578,20 +578,6 @@
     "timeDetail": "발표 완료 · EPS 2.68 (+6.1% 상회)"
   },
   {
-    "id": "87D80DB1-CBE9-5B37-807D-1883B4C54B3D",
-    "title": "삼성전자 실적 발표 (IR·컨퍼런스콜)",
-    "category": "주식/금융",
-    "date": "2026-11-18T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "005930 | 기업설명회(IR)개최(안내공시) (공시일 11/13(금)) | 시간·방식은 공시 원문 확인",
-    "source": "dart",
-    "createdAt": "2026-11-14T00:36:58Z",
-    "linkURL": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801115",
-    "searchURL": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+%EC%8B%A4%EC%A0%81+%EB%B0%9C%ED%91%9C",
-    "timeDetail": "IR 개최"
-  },
-  {
     "id": "0A4985CA-C715-5C66-AF5B-5BB9BE70728E",
     "title": "[신혼희망타운] 남양주왕숙 A-2블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고 · 당첨자 발표",
     "category": "부동산",
@@ -883,12 +869,12 @@
     "date": "2026-12-09T03:00:00Z",
     "isCompleted": false,
     "isDDay": true,
-    "memo": "AVGO FY2026 Q4 | EPS 예상 3.89 | 매출 예상 $35.59B",
+    "memo": "AVGO FY2026 Q4 | EPS 예상 3.89 | 매출 예상 $35.59B | EPS 실제 3.91 | 매출 실제 $35.44B (-0.4% 하회)",
     "source": "finnhub",
     "createdAt": "2026-11-01T11:37:09Z",
     "linkURL": "https://finance.yahoo.com/quote/AVGO/",
     "searchURL": "https://search.naver.com/search.naver?query=%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4+%EC%8B%A4%EC%A0%81",
-    "timeDetail": "장 마감 후 (AMC) · 한국시간 다음날 새벽"
+    "timeDetail": "발표 완료 · EPS 3.91 (+0.5% 상회)"
   },
   {
     "id": "D4F45E5D-27B9-50DB-9F04-76003D25C688",
@@ -897,12 +883,12 @@
     "date": "2026-12-10T03:00:00Z",
     "isCompleted": false,
     "isDDay": true,
-    "memo": "경기도 | 분양주택 | 공고 11/13(금) | 마감 12/10(목) | 상태: 접수중 | 분양가·세부 접수일정은 공고문 확인 | 공식접수: LH청약플러스",
+    "memo": "경기도 | 분양주택 | 공고 11/13(금) | 마감 12/10(목) | 상태: 접수마감 | 분양가·세부 접수일정은 공고문 확인 | 공식접수: LH청약플러스",
     "source": "lh",
     "createdAt": "2026-11-14T00:36:52Z",
     "linkURL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "searchURL": "https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EC%9A%B0%EC%A0%95+A-1%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%9E%94%EC%97%AC%EC%84%B8%EB%8C%80+%EC%B6%94%EA%B0%80%EC%9E%85%EC%A3%BC%EC%9E%90%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0%28%EC%88%9C%EB%B2%88%EC%B6%94%EC%B2%A8+%EB%8F%99%ED%98%B8%EC%A7%80%EC%A0%95%29",
-    "timeDetail": "접수중"
+    "timeDetail": "접수마감"
   },
   {
     "id": "82ED494B-F0A7-5FB3-A390-A34797B71D25",
