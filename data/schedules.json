@@ -936,6 +936,21 @@
     "priceWon": 447940000
   },
   {
+    "id": "0B4B55CF-80DC-529A-A1CD-70A889FEAEDA",
+    "title": "[무순위] 천왕역 모아엘가 트레뷰(12차) · 청약 접수",
+    "category": "부동산",
+    "date": "2026-12-15T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 구로구 오리로 1165 | 총 18세대 | 분양가 10.8억~10.9억 | 1순위 12/15(화) → 당첨발표 12/18(금) → 계약 12/21(월) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-11T09:57:10Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%9C%EC%99%95%EC%97%AD+%EB%AA%A8%EC%95%84%EC%97%98%EA%B0%80+%ED%8A%B8%EB%A0%88%EB%B7%B0%2812%EC%B0%A8%29+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 10.8억~10.9억",
+    "priceWon": 1076000000
+  },
+  {
     "id": "931A21DC-F946-52D5-B8CF-895B407335A1",
     "title": "[일반분양] 서초 롯데캐슬 아트팰리스 · 1순위 접수",
     "category": "부동산",
@@ -991,6 +1006,21 @@
     "linkURL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
     "searchURL": "https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EB%B2%95%EC%A1%B0%ED%83%80%EC%9A%B4+S3%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%9E%85%EC%A3%BC%EC%9E%90%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0",
     "timeDetail": "공고중"
+  },
+  {
+    "id": "956896CE-8FAE-5B6A-8243-9651FB26DF3B",
+    "title": "[무순위] 천왕역 모아엘가 트레뷰(12차) · 당첨자 발표",
+    "category": "부동산",
+    "date": "2026-12-18T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 구로구 오리로 1165 | 총 18세대 | 분양가 10.8억~10.9억 | 1순위 12/15(화) → 당첨발표 12/18(금) → 계약 12/21(월) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-11T09:57:10Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%9C%EC%99%95%EC%97%AD+%EB%AA%A8%EC%95%84%EC%97%98%EA%B0%80+%ED%8A%B8%EB%A0%88%EB%B7%B0%2812%EC%B0%A8%29+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 10.8억~10.9억",
+    "priceWon": 1076000000
   },
   {
     "id": "75FEFC15-0D31-5646-B50A-C3F88609B115",
