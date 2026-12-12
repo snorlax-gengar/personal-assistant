@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-12T19:23:28+09:00",
+  "updatedAt": "2026-12-12T21:04:22+09:00",
   "sources": {
     "applyhome": {
       "status": "ok",
       "label": "청약홈",
       "count": 14,
-      "lastSuccess": "2026-12-12T19:23:28+09:00"
+      "lastSuccess": "2026-12-12T21:04:22+09:00"
     },
     "applyhome_remnant": {
       "status": "ok",
       "label": "청약홈 무순위",
       "count": 4,
-      "lastSuccess": "2026-12-12T19:23:28+09:00"
+      "lastSuccess": "2026-12-12T21:04:22+09:00"
     },
     "lh": {
       "status": "ok",
       "label": "LH청약플러스",
       "count": 3,
-      "lastSuccess": "2026-12-12T19:23:28+09:00"
+      "lastSuccess": "2026-12-12T21:04:22+09:00"
     },
     "finnhub": {
       "status": "ok",
       "label": "미국 실적(Finnhub)",
       "count": 16,
-      "lastSuccess": "2026-12-12T19:23:28+09:00"
+      "lastSuccess": "2026-12-12T21:04:22+09:00"
     },
     "dart": {
       "status": "ok",
       "label": "국내 공시(DART)",
       "count": 1,
-      "lastSuccess": "2026-12-12T19:23:28+09:00"
+      "lastSuccess": "2026-12-12T21:04:22+09:00"
     }
   }
 }
