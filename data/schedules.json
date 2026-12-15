@@ -10,20 +10,6 @@
     "date": "2026-10-03T09:10:11Z"
   },
   {
-    "id": "A7152CAD-7A2B-55F3-B2A9-8BAC48D39A17",
-    "title": "TSMC 실적 발표",
-    "category": "주식/금융",
-    "date": "2026-10-15T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "TSM FY2026 Q3 | EPS 예상 29.24 | 매출 예상 $1485.96B | EPS 실제 148.94 | 매출 실제 $1512.75B (+1.8% 상회)",
-    "source": "finnhub",
-    "createdAt": "2026-11-01T11:37:09Z",
-    "linkURL": "https://finance.yahoo.com/quote/TSM/",
-    "searchURL": "https://search.naver.com/search.naver?query=TSMC+%EC%8B%A4%EC%A0%81",
-    "timeDetail": "발표 완료 · EPS 148.94 (+409.4% 상회)"
-  },
-  {
     "id": "9AF8AFA4-D535-5BAC-B10B-C10EC150AE33",
     "title": "[무순위] e편한세상 에코델타 센터포인트(19BL) · 청약 접수",
     "category": "부동산",
@@ -1247,6 +1233,20 @@
     "createdAt": "2026-11-15T23:42:17Z",
     "linkURL": "https://finance.yahoo.com/quote/MU/",
     "searchURL": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0+%EC%8B%A4%EC%A0%81",
+    "timeDetail": "발표 시간 미정"
+  },
+  {
+    "id": "1F5B1A3C-2123-5887-B7AB-80BA50FC0D14",
+    "title": "TSMC 실적 발표",
+    "category": "주식/금융",
+    "date": "2027-04-14T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "TSM FY2027 Q1 | EPS 예상 33.94 | 매출 예상 $1749.69B",
+    "source": "finnhub",
+    "createdAt": "2026-12-15T14:53:09Z",
+    "linkURL": "https://finance.yahoo.com/quote/TSM/",
+    "searchURL": "https://search.naver.com/search.naver?query=TSMC+%EC%8B%A4%EC%A0%81",
     "timeDetail": "발표 시간 미정"
   }
 ]
