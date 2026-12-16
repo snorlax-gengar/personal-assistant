@@ -1010,6 +1010,20 @@
     "priceWon": 883500000
   },
   {
+    "id": "6FC350BD-4897-5FBD-9273-C4BA19D2BAEA",
+    "title": "[신혼희망타운] 과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고 · 접수 마감",
+    "category": "부동산",
+    "date": "2026-12-30T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 | 행복주택(신혼희망) | 공고 12/16(수) | 마감 12/30(수) | 상태: 공고중 | 분양가·세부 접수일정은 공고문 확인 | 공식접수: LH청약플러스",
+    "source": "lh",
+    "createdAt": "2026-12-16T10:01:50Z",
+    "linkURL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%BC%EC%B2%9C%EC%A3%BC%EC%95%94+C2%EB%B8%94%EB%A1%9D+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EC%9E%85%EC%A3%BC%EC%9E%90+%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0",
+    "timeDetail": "공고중"
+  },
+  {
     "id": "EE673E14-6F6A-5ABC-80DC-90EC63F19996",
     "title": "[공공분양] 의정부법조타운지구 S3블록 공공분양주택 · 당첨자 발표",
     "category": "부동산",
