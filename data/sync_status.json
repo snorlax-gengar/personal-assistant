@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T07:43:56+09:00",
+  "updatedAt": "2026-12-20T10:35:45+09:00",
   "sources": {
     "applyhome": {
       "status": "ok",
       "label": "청약홈",
       "count": 12,
-      "lastSuccess": "2026-12-20T07:43:56+09:00"
+      "lastSuccess": "2026-12-20T10:35:45+09:00"
     },
     "applyhome_remnant": {
       "status": "ok",
       "label": "청약홈 무순위",
       "count": 3,
-      "lastSuccess": "2026-12-20T07:43:56+09:00"
+      "lastSuccess": "2026-12-20T10:35:45+09:00"
     },
     "lh": {
       "status": "error",
@@ -23,13 +23,13 @@
       "status": "ok",
       "label": "미국 실적(Finnhub)",
       "count": 17,
-      "lastSuccess": "2026-12-20T07:43:56+09:00"
+      "lastSuccess": "2026-12-20T10:35:45+09:00"
     },
     "dart": {
       "status": "ok",
       "label": "국내 공시(DART)",
       "count": 1,
-      "lastSuccess": "2026-12-20T07:43:56+09:00"
+      "lastSuccess": "2026-12-20T10:35:45+09:00"
     }
   }
 }
