@@ -10,34 +10,6 @@
     "date": "2026-10-03T09:10:11Z"
   },
   {
-    "id": "78822B53-7301-55E0-A6CF-9CE4F207300E",
-    "title": "메타 실적 발표",
-    "category": "주식/금융",
-    "date": "2026-10-21T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "META FY2026 Q3 | EPS 예상 6.87 | 매출 예상 $64.64B | EPS 실제 7.40 | 매출 실제 $64.60B (-0.1% 하회)",
-    "source": "finnhub",
-    "createdAt": "2026-11-01T11:37:09Z",
-    "linkURL": "https://finance.yahoo.com/quote/META/",
-    "searchURL": "https://search.naver.com/search.naver?query=%EB%A9%94%ED%83%80+%EC%8B%A4%EC%A0%81",
-    "timeDetail": "발표 완료 · EPS 7.40 (+7.7% 상회)"
-  },
-  {
-    "id": "1B64D6E5-0E6B-505E-8B43-7E959CCBD8D3",
-    "title": "테슬라 실적 발표",
-    "category": "주식/금융",
-    "date": "2026-10-21T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "TSLA FY2026 Q3 | EPS 예상 0.44 | 매출 예상 $28.44B | EPS 실제 0.48 | 매출 실제 $28.05B (-1.4% 하회)",
-    "source": "finnhub",
-    "createdAt": "2026-11-01T11:37:09Z",
-    "linkURL": "https://finance.yahoo.com/quote/TSLA/",
-    "searchURL": "https://search.naver.com/search.naver?query=%ED%85%8C%EC%8A%AC%EB%9D%BC+%EC%8B%A4%EC%A0%81",
-    "timeDetail": "발표 완료 · EPS 0.48 (+10.1% 상회)"
-  },
-  {
     "id": "438BB28F-5C96-5607-A846-29BC8554FF08",
     "title": "[무순위] e편한세상 에코델타 센터포인트(19BL) · 당첨자 발표",
     "category": "부동산",
@@ -1261,6 +1233,20 @@
     "createdAt": "2026-12-15T14:53:09Z",
     "linkURL": "https://finance.yahoo.com/quote/TSM/",
     "searchURL": "https://search.naver.com/search.naver?query=TSMC+%EC%8B%A4%EC%A0%81",
+    "timeDetail": "발표 시간 미정"
+  },
+  {
+    "id": "185A2EF8-1862-5AAD-9B3F-86422AEC58A1",
+    "title": "테슬라 실적 발표",
+    "category": "주식/금융",
+    "date": "2027-04-20T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "TSLA FY2027 Q1 | EPS 예상 0.37 | 매출 예상 $26.58B",
+    "source": "finnhub",
+    "createdAt": "2026-12-20T23:00:22Z",
+    "linkURL": "https://finance.yahoo.com/quote/TSLA/",
+    "searchURL": "https://search.naver.com/search.naver?query=%ED%85%8C%EC%8A%AC%EB%9D%BC+%EC%8B%A4%EC%A0%81",
     "timeDetail": "발표 시간 미정"
   }
 ]
