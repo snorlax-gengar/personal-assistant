@@ -6,103 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:✦ [개인비서 Blanc] 전체 일정
 X-WR-TIMEZONE:Asia/Seoul
 BEGIN:VEVENT
-UID:438bb28f-5c96-5607-a846-29bc8554ff08@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:[🏠] [무순위] e편한세상 에코델타 센터포인트(19BL)
-  · 당첨자 발표 (분양가 4.8억)
-DESCRIPTION:💰 [분양가]: 분양가 4.8억\n📋 [단지 요약]: 부
- 산광역시 강서구 강동동 에코델타시티 내 공동 19BL | 총 
- 1세대 | 분양가 4.8억 | 1순위 10/19(월) → 당첨발표 10/22(목
- ) → 계약 11/6(금) | 공식접수: 청약홈\n🏛 [공식 접수처 (
- 청약홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblanc
- DetailView.do?houseManageNo=2026910255&pblancNo=2026910255\n🔍 [단지 
- 분석 & 공고 요약글]: https://search.naver.com/search.naver?query=e%
- ED%8E%B8%ED%95%9C%EC%84%B8%EC%83%81+%EC%97%90%EC%BD%94%EB%8D%B8%ED%83%80+%
- EC%84%BC%ED%84%B0%ED%8F%AC%EC%9D%B8%ED%8A%B8%2819BL%29+%EC%B2%AD%EC%95%BD\
- n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView
- .do?houseManageNo=2026910255&pblancNo=2026910255
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[무순위] e편한세상 에코델타 센터포인트(19BL) ·
-  당첨자 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [무순위] e편한세상 에코델타 센터포인트(1
- 9BL) · 당첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:8bf34072-bc65-541a-b5f3-1d9d4e073d7c@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:[🏠] [무순위] 에코델타시티 푸르지오 센터파크(18B
- L) · 당첨자 발표 (분양가 4.8억)
-DESCRIPTION:💰 [분양가]: 분양가 4.8억\n📋 [단지 요약]: 부
- 산광역시 강서구 강동동 에코델타시티 내 공동 18BL | 총 
- 1세대 | 분양가 4.8억 | 1순위 10/19(월) → 당첨발표 10/22(목
- ) → 계약 11/6(금) | 공식접수: 청약홈\n🏛 [공식 접수처 (
- 청약홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblanc
- DetailView.do?houseManageNo=2026910254&pblancNo=2026910254\n🔍 [단지 
- 분석 & 공고 요약글]: https://search.naver.com/search.naver?query=%E
- C%97%90%EC%BD%94%EB%8D%B8%ED%83%80%EC%8B%9C%ED%8B%B0+%ED%91%B8%EB%A5%B4%EC
- %A7%80%EC%98%A4+%EC%84%BC%ED%84%B0%ED%8C%8C%ED%81%AC%2818BL%29+%EC%B2%AD%E
- C%95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView
- .do?houseManageNo=2026910254&pblancNo=2026910254
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[무순위] 에코델타시티 푸르지오 센터파크(18BL) 
- · 당첨자 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [무순위] 에코델타시티 푸르지오 센터파크
- (18BL) · 당첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:812a8c91-dfb3-5cbd-ae68-13729a114c47@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:[🏠] [무순위] 청계 노르웨이숲(13차) · 당첨자 발
- 표 (분양가 7.6억)
-DESCRIPTION:💰 [분양가]: 분양가 7.6억\n📋 [단지 요약]: 서
- 울특별시 중구 황학동 1756번지 일원 | 총 10세대 | 분양가
-  7.6억 | 1순위 10/19(월) → 당첨발표 10/22(목) → 계약 10/26(
- 월)~10/28(수) | 공식접수: 청약홈\n🏛 [공식 접수처 (청약
- 홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetail
- View.do?houseManageNo=2026910263&pblancNo=2026910263\n🔍 [단지 분석 
- & 공고 요약글]: https://search.naver.com/search.naver?query=%EC%B2%AD
- %EA%B3%84+%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%EC%88%B2%2813%EC%B0%A8%29+%
- EC%B2%AD%EC%95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView
- .do?houseManageNo=2026910263&pblancNo=2026910263
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[무순위] 청계 노르웨이숲(13차) · 당첨자 발표 D
- -Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [무순위] 청계 노르웨이숲(13차) · 당첨자 
- 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1c8cca48-1621-53ca-b8f3-3357b10fef92@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:[🏠] [공공분양] 고덕강일지구 3단지 토지임대부(
@@ -136,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:29d4203a-4c43-5439-9531-d4b8a0ce5454@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:[📈] SK하이닉스 잠정실적 공시 (공시 완료)
@@ -159,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:337a15ae-3627-5b7b-8cf8-1422b9f33f2c@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:[📈] 구글(알파벳) 실적 발표 (발표 완료 · EPS 2.67 (
@@ -183,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ae27f95f-7c0e-5870-a693-eb6c9f413f4f@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:[📈] 마이크로소프트 실적 발표 (발표 완료 · EPS 4.
@@ -207,7 +112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e5cc9529-993e-56f2-b456-5a7a4693f3a5@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:[📈] 아마존 실적 발표 (발표 완료 · EPS 1.89 (-5.6% 
@@ -231,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e023f52-4397-553d-b648-7bbe1bdf6a48@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:[🏠] [무순위] 과천 디에트르 퍼스티지(S2BL) · 청약
@@ -263,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94cc40fc-ac87-5205-977d-85b280accb4e@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:[📈] 애플 실적 발표 (발표 완료 · EPS 2.10 (+3.6% 상
@@ -287,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d738d04b-ff6e-59bf-bd60-f5379692c681@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:[📈] AMD 실적 발표 (발표 완료 · EPS 2.09 (+6.1% 상회))
@@ -310,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b8961a4a-70e8-586b-94f9-4e3dff1443e4@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[📈] ARM 실적 발표 (발표 완료 · EPS 0.52 (+8.4% 상회))
@@ -333,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f4c240d4-daad-55f0-a35f-20fe39779c37@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[📈] 퀄컴 실적 발표 (발표 완료 · EPS 2.17 (-1.4% 하
@@ -357,7 +262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9dcfafe4-bcb9-5258-99bc-03841bab9133@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:[🏠] [무순위] 과천 디에트르 퍼스티지(S2BL) · 당첨
@@ -389,7 +294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:741d695b-b140-5792-b3ed-d22c7eaeba43@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:[🏠] [무순위] 빌리브센트하이(2차) · 청약 접수 (
@@ -421,7 +326,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3e49e6d1-5d84-5a17-85db-4f701b042cd9@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:[🏠] [일반분양] 구리갈매역세권 B-1블록 신안인스
@@ -455,7 +360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:af72d2c6-dbd5-50aa-90ae-adc75240f7df@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:[🏠] [일반분양] 구리갈매역세권 B-1블록 신안인스
@@ -489,7 +394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2baae409-ce17-5ce8-b3ac-cd54ea95e889@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:[🏠] [무순위] 오남역 서희스타힐스 여의재 3단지 (
@@ -522,7 +427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ac3a1499-cefa-55ae-9c3d-4dc4af57b968@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:[🏠] [신혼희망타운] 남양주왕숙 A-2블록 신혼희망
@@ -561,7 +466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b41bdc44-7e1b-5c8e-a0e2-8c15df057033@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[🏠] [무순위] 빌리브센트하이(2차) · 당첨자 발표 
@@ -593,7 +498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2a203c-8f6c-5af0-98d8-de2670a932a0@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[🏠] [신혼희망타운] 구리갈매역세권 A-1BL 신혼희
@@ -630,7 +535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:330e6357-e701-5854-9542-8e96cc6b77e7@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[🏠] [신혼희망타운] 남양주왕숙 A-2블록 신혼희망
@@ -667,7 +572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef3dd505-feb6-522c-808e-13006a31a366@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[🏠] [공공분양] 고양지축 B-1블록 공공분양주택 잔
@@ -701,7 +606,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:92a3150d-ee34-50b9-bf89-ada911c27d4b@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:[🏠] [신혼희망타운] 고양장항 A-2\, A-4\, A-5블록 신
@@ -738,7 +643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:09516073-7d16-5a95-83cf-3bac75cf2e99@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:[🏠] [무순위] 오남역 서희스타힐스 여의재 3단지 (
@@ -771,7 +676,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4c4a257-35fc-518b-bdde-2013032d63dc@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:[🏠] [무순위] 청계 노르웨이숲(14차) · 청약 접수 (
@@ -803,7 +708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6024bd2b-c4a5-5d0e-bd0a-c17cfc5e1115@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:[🏠] [일반분양] 의정부역 펠리스타워 양우내안애 
@@ -836,7 +741,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d024d72c-e67a-5202-bbad-6ca09e524f67@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:[🏠] [일반분양] 중화역 라온프라이빗 센트로 · 특
@@ -869,7 +774,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2e1f0497-3652-59d1-8020-e75b3795c411@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:[🏠] [일반분양] 구리갈매역세권 B-1블록 신안인스
@@ -903,7 +808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deabb103-ba54-5805-8a5a-1226084b644f@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:[🏠] [일반분양] 의정부역 펠리스타워 양우내안애 
@@ -936,7 +841,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4f53b48-ac61-578b-b415-6e44c8aa934e@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:[🏠] [일반분양] 중화역 라온프라이빗 센트로 · 1
@@ -969,7 +874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea5ba984-424e-568b-ba87-3e68e58d7347@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:[📈] 엔비디아 실적 발표 (발표 완료 · EPS 2.68 (+6.1%
@@ -993,7 +898,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0a4985ca-c715-5c66-af5b-5bb9be70728e@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:[🏠] [신혼희망타운] 남양주왕숙 A-2블록 신혼희망
@@ -1032,7 +937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b282aee-3562-5c86-bbaf-af9ad32d73f0@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:[🏠] [무순위] 청계 노르웨이숲(14차) · 당첨자 발
@@ -1064,7 +969,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:023bdef4-c2b8-56a7-8b19-77d4c41840aa@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:[🏠] [무순위] 잠실 래미안아이파크 · 청약 접수 (~
@@ -1097,7 +1002,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4c4181d-c53c-57ee-a188-b47d64aebd7c@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:[🏠] [무순위] 잠실 래미안아이파크 · 특별공급 접
@@ -1130,7 +1035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b0cb967-167c-5725-b0dc-c6f3e5b45792@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:[🏠] [일반분양] 의정부역 펠리스타워 양우내안애 
@@ -1163,7 +1068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:90ed9023-c5ff-571d-ab01-2bf5fe4eebcf@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:[🏠] [일반분양] 경희궁 에피트 · 특별공급 접수 (
@@ -1195,7 +1100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2fcd4725-102a-56fc-8d23-6cb2ce6d1be8@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:[🏠] [일반분양] 중화역 라온프라이빗 센트로 · 당
@@ -1228,7 +1133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bfc41092-a50d-5179-8bb2-04dc68b3fd08@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:[🏠] [공공분양] 고덕강일지구 3단지 토지임대부(
@@ -1262,7 +1167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d266d0ee-d370-5089-9438-c766aad2f469@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:[🏠] [일반분양] 경희궁 에피트 · 1순위 접수 (분양
@@ -1294,7 +1199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd6ad36-653c-53f8-8d53-58b547b21ea9@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:[🏠] [무순위] 잠실 래미안아이파크 · 당첨자 발표
@@ -1327,7 +1232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:86473d35-ff02-562c-a1e9-36c0e3ae2dbb@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:[🏠] [공공분양] 왕숙 한신더휴 센텀(남양주 왕숙 A
@@ -1361,7 +1266,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6f72c10d-b44c-5f45-8a40-28e8e3d902a4@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:[🏠] [일반분양] 고양 한신더휴 퍼스트원 · 특별공
@@ -1393,7 +1298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e26f034e-c43c-5ac6-a84e-6432efea8e18@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[🏠] [공공분양] 왕숙 한신더휴 센텀(남양주 왕숙 A
@@ -1427,7 +1332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44cfcc3d-7e8c-5caf-993e-1f4b8ad775f9@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[🏠] [일반분양] 고양 한신더휴 퍼스트원 · 1순위 
@@ -1459,7 +1364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5fd2d3d-95a2-5c96-92d9-b6a2e81ed87e@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[🏠] [무순위] 청량리 롯데캐슬 하이루체 · 청약 
@@ -1491,7 +1396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f8c7ab47-13d6-5107-9e6f-7dac9d4f9bbf@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[🏠] [일반분양] 경희궁 에피트 · 당첨자 발표 (분
@@ -1523,7 +1428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0141dd1b-29d5-52e9-bce7-5dcb88811aff@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[🏠] [무순위] 청량리 롯데캐슬 하이루체 · 당첨자
@@ -1554,74 +1459,8 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:020242ce-7bff-54e2-b5b7-6a0aa7f44e5f@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:[🏠] [공공분양] 왕숙 한신더휴 센텀(남양주 왕숙 A
- -17BL) 공공분양주택 · 당첨자 발표 (분양가 6억~6.1억)
-DESCRIPTION:💰 [분양가]: 분양가 6억~6.1억\n📋 [단지 요약]: 
- 경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공
- 주택지구 A-17BL | 총 379세대 | 분양가 6억~6.1억 | 분양가상
- 한제 | 특별공급 11/30(월) → 1순위 12/1(화) → 2순위 12/2(
- 수) → 당첨발표 12/8(화) → 계약 2/15(월)~2/17(수) | 공식접
- 수: 청약홈\n🏛 [공식 접수처 (청약홈)]: https://www.applyhome
- .co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblan
- cNo=2026000575\n🔍 [단지 분석 & 공고 요약글]: https://search.na
- ver.com/search.naver?query=%EC%99%95%EC%88%99+%ED%95%9C%EC%8B%A0%EB%8D%94%
- ED%9C%B4+%EC%84%BC%ED%85%80%28%EB%82%A8%EC%96%91%EC%A3%BC+%EC%99%95%EC%88%
- 99+A-17BL%29+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2
- %AD%EC%95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000575&pblancNo=2026000575
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[공공분양] 왕숙 한신더휴 센텀(남양주 왕숙 A-17
- BL) 공공분양주택 · 당첨자 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [공공분양] 왕숙 한신더휴 센텀(남양주 왕
- 숙 A-17BL) 공공분양주택 · 당첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c771f245-c138-5794-8911-8c7e20baa1ce@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:[🏠] [일반분양] 고양 한신더휴 퍼스트원 · 당첨자
-  발표 (분양가 6.4억~8.5억)
-DESCRIPTION:💰 [분양가]: 분양가 6.4억~8.5억\n📋 [단지 요약]
- : 경기도 고양시 덕양구 행신동 173-1번지 일원 | 총 102세
- 대 | 분양가 6.4억~8.5억 | 특별공급 11/30(월) → 1순위 12/1(
- 화) → 2순위 12/2(수) → 당첨발표 12/9(수) → 계약 12/21(월
- )~12/23(수) | 공식접수: 청약홈\n🏛 [공식 접수처 (청약홈)
- ]: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000585&pblancNo=2026000585\n🔍 [단지 분석 & 공고 요
- 약글]: https://search.naver.com/search.naver?query=%EA%B3%A0%EC%96%91+%E
- D%95%9C%EC%8B%A0%EB%8D%94%ED%9C%B4+%ED%8D%BC%EC%8A%A4%ED%8A%B8%EC%9B%90+%E
- C%B2%AD%EC%95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000585&pblancNo=2026000585
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[일반분양] 고양 한신더휴 퍼스트원 · 당첨자 
- 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [일반분양] 고양 한신더휴 퍼스트원 · 당
- 첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:d1aaa92f-ade3-5434-8f17-6e2b4ebbc5c7@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[📈] 브로드컴 실적 발표 (발표 완료 · EPS 3.91 (+0.6%
@@ -1645,7 +1484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d4f45e5d-27b9-50db-9f04-76003d25c688@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[🏠] [공공분양] 의정부우정 A-1블록 공공분양주택 
@@ -1681,181 +1520,15 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:82ed494b-f0a7-5fb3-a390-a34797b71d25@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:[🏠] [일반분양] 서초 롯데캐슬 아트팰리스 · 특별
- 공급 접수 (분양가 8.8억~11.7억)
-DESCRIPTION:💰 [분양가]: 분양가 8.8억~11.7억\n📋 [단지 요약
- ]: 서울특별시 서초구 서초동 1448번지 | 총 146세대 | 분양
- 가 8.8억~11.7억 | 투기과열·분양가상한제 | 특별공급 12/14
- (월) → 1순위 12/15(화) → 2순위 12/17(목) → 당첨발표 12/23
- (수) → 계약 1/4(월)~1/6(수) | 공식접수: 청약홈\n🏛 [공식
-  접수처 (청약홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTLttot
- PblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547\n🔍 [단지
-  분석 & 공고 요약글]: https://search.naver.com/search.naver?query=%
- EC%84%9C%EC%B4%88+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%EC%95%84%ED%8A%B8%
- ED%8C%B0%EB%A6%AC%EC%8A%A4+%EC%B2%AD%EC%95%BD\n✦ [개인비서 Blanc 자
- 동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000547&pblancNo=2026000547
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[일반분양] 서초 롯데캐슬 아트팰리스 · 특별공
- 급 접수 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [일반분양] 서초 롯데캐슬 아트팰리스 · 
- 특별공급 접수 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:159e7fa8-a0b8-5719-ba16-eccb166f4f1c@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[🏠] [공공분양] 의정부법조타운지구 S1블록 공공
- 분양주택 · 1순위 접수 (~12/16(수) · 분양가 4.5억~6.2억)
-DESCRIPTION:💰 [분양가]: ~12/16(수) · 분양가 4.5억~6.2억\n📋 
- [단지 요약]: 경기도 의정부시 고산동 698번지 일원 의정
- 부법조타운 공공주택지구 내 S1블록 | 총 354세대 | 분양
- 가 4.5억~6.2억 | 분양가상한제 | 1순위 12/15(화)~12/16(수) →
-  2순위 12/17(목)~12/18(금) → 당첨발표 1/6(수) → 계약 3/25(
- 목)~3/31(수) | 공식접수: 청약홈\n🏛 [공식 접수처 (청약
- 홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?ho
- useManageNo=2026000621&pblancNo=2026000621\n🔍 [단지 분석 & 공고 
- 요약글]: https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95
- %EB%B6%80%EB%B2%95%EC%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S1%EB%B8%9
- 4%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%A
- D%EC%95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000621&pblancNo=2026000621
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[공공분양] 의정부법조타운지구 S1블록 공공분
- 양주택 · 1순위 접수 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [공공분양] 의정부법조타운지구 S1블록 공
- 공분양주택 · 1순위 접수 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a1a20571-b610-5e5e-9ce4-e31f9c98b4d2@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[🏠] [공공분양] 의정부법조타운지구 S3블록 공공
- 분양주택 · 1순위 접수 (~12/16(수) · 분양가 4.5억~5.9억)
-DESCRIPTION:💰 [분양가]: ~12/16(수) · 분양가 4.5억~5.9억\n📋 
- [단지 요약]: 경기도 의정부시 고산동 536번지 일원 의정
- 부법조타운 공공주택지구 내 S3블록 | 총 544세대 | 분양
- 가 4.5억~5.9억 | 분양가상한제 | 1순위 12/15(화)~12/16(수) →
-  2순위 12/17(목)~12/18(금) → 당첨발표 1/5(화) → 계약 3/25(
- 목)~3/31(수) | 공식접수: 청약홈\n🏛 [공식 접수처 (청약
- 홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?ho
- useManageNo=2026000617&pblancNo=2026000617\n🔍 [단지 분석 & 공고 
- 요약글]: https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95
- %EB%B6%80%EB%B2%95%EC%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S3%EB%B8%9
- 4%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%A
- D%EC%95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000617&pblancNo=2026000617
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[공공분양] 의정부법조타운지구 S3블록 공공분
- 양주택 · 1순위 접수 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [공공분양] 의정부법조타운지구 S3블록 공
- 공분양주택 · 1순위 접수 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0b4b55cf-80dc-529a-a1cd-70a889feaeda@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[🏠] [무순위] 천왕역 모아엘가 트레뷰(12차) · 청
- 약 접수 (분양가 10.8억~10.9억)
-DESCRIPTION:💰 [분양가]: 분양가 10.8억~10.9억\n📋 [단지 요
- 약]: 서울특별시 구로구 오리로 1165 | 총 18세대 | 분양가 
- 10.8억~10.9억 | 1순위 12/15(화) → 당첨발표 12/18(금) → 계
- 약 12/21(월) | 공식접수: 청약홈\n🏛 [공식 접수처 (청약
- 홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetail
- View.do?houseManageNo=2026910314&pblancNo=2026910314\n🔍 [단지 분석 
- & 공고 요약글]: https://search.naver.com/search.naver?query=%EC%B2%9C
- %EC%99%95%EC%97%AD+%EB%AA%A8%EC%95%84%EC%97%98%EA%B0%80+%ED%8A%B8%EB%A0%88
- %EB%B7%B0%2812%EC%B0%A8%29+%EC%B2%AD%EC%95%BD\n✦ [개인비서 Blanc 자
- 동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView
- .do?houseManageNo=2026910314&pblancNo=2026910314
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[무순위] 천왕역 모아엘가 트레뷰(12차) · 청약 
- 접수 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [무순위] 천왕역 모아엘가 트레뷰(12차) · 
- 청약 접수 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:931a21dc-f946-52d5-b8cf-895b407335a1@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[🏠] [일반분양] 서초 롯데캐슬 아트팰리스 · 1순
- 위 접수 (분양가 8.8억~11.7억)
-DESCRIPTION:💰 [분양가]: 분양가 8.8억~11.7억\n📋 [단지 요약
- ]: 서울특별시 서초구 서초동 1448번지 | 총 146세대 | 분양
- 가 8.8억~11.7억 | 투기과열·분양가상한제 | 특별공급 12/14
- (월) → 1순위 12/15(화) → 2순위 12/17(목) → 당첨발표 12/23
- (수) → 계약 1/4(월)~1/6(수) | 공식접수: 청약홈\n🏛 [공식
-  접수처 (청약홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTLttot
- PblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547\n🔍 [단지
-  분석 & 공고 요약글]: https://search.naver.com/search.naver?query=%
- EC%84%9C%EC%B4%88+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%EC%95%84%ED%8A%B8%
- ED%8C%B0%EB%A6%AC%EC%8A%A4+%EC%B2%AD%EC%95%BD\n✦ [개인비서 Blanc 자
- 동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000547&pblancNo=2026000547
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[일반분양] 서초 롯데캐슬 아트팰리스 · 1순위 
- 접수 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [일반분양] 서초 롯데캐슬 아트팰리스 · 1
- 순위 접수 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:c17840db-22ca-5314-9a0b-b9e52c293fd3@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:[📈] 마이크론 실적 발표 (발표 완료 · EPS 39.93 (+1.4
+SUMMARY:[📈] 마이크론 실적 발표 (발표 완료 · EPS 39.93 (+1.1
  % 상회))
-DESCRIPTION:⏰ [발표 시간]: 발표 완료 · EPS 39.93 (+1.4% 상회)\
- n📊 [종목 정보]: MU FY2027 Q1 | EPS 예상 39.39 | 매출 예상 $63
- .85B | EPS 실제 39.93 | 매출 실제 $63.61B (-0.4% 하회)\n📈 [실
+DESCRIPTION:⏰ [발표 시간]: 발표 완료 · EPS 39.93 (+1.1% 상회)\
+ n📊 [종목 정보]: MU FY2027 Q1 | EPS 예상 39.49 | 매출 예상 $63
+ .98B | EPS 실제 39.93 | 매출 실제 $63.61B (-0.6% 하회)\n📈 [실
  적 공시 및 시세 확인]: https://finance.yahoo.com/quote/MU/\n✦ [
  개인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/MU/
@@ -1872,7 +1545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c65d9fac-e0ae-544c-96cc-22be4c703944@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[🏠] [공공분양] 의정부법조타운 S1블록 공공분양
@@ -1905,7 +1578,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2db91745-63c5-54fc-a6fa-b6b4243ffd92@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[🏠] [공공분양] 의정부법조타운 S3블록 공공분양
@@ -1937,139 +1610,8 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:956896ce-8fae-5b6a-8243-9651fb26df3b@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:[🏠] [무순위] 천왕역 모아엘가 트레뷰(12차) · 당
- 첨자 발표 (분양가 10.8억~10.9억)
-DESCRIPTION:💰 [분양가]: 분양가 10.8억~10.9억\n📋 [단지 요
- 약]: 서울특별시 구로구 오리로 1165 | 총 18세대 | 분양가 
- 10.8억~10.9억 | 1순위 12/15(화) → 당첨발표 12/18(금) → 계
- 약 12/21(월) | 공식접수: 청약홈\n🏛 [공식 접수처 (청약
- 홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetail
- View.do?houseManageNo=2026910314&pblancNo=2026910314\n🔍 [단지 분석 
- & 공고 요약글]: https://search.naver.com/search.naver?query=%EC%B2%9C
- %EC%99%95%EC%97%AD+%EB%AA%A8%EC%95%84%EC%97%98%EA%B0%80+%ED%8A%B8%EB%A0%88
- %EB%B7%B0%2812%EC%B0%A8%29+%EC%B2%AD%EC%95%BD\n✦ [개인비서 Blanc 자
- 동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView
- .do?houseManageNo=2026910314&pblancNo=2026910314
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[무순위] 천왕역 모아엘가 트레뷰(12차) · 당첨
- 자 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [무순위] 천왕역 모아엘가 트레뷰(12차) · 
- 당첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:75fefc15-0d31-5646-b50a-c3f88609b115@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:[🏠] [일반분양] 서초 롯데캐슬 아트팰리스 · 당첨
- 자 발표 (분양가 8.8억~11.7억)
-DESCRIPTION:💰 [분양가]: 분양가 8.8억~11.7억\n📋 [단지 요약
- ]: 서울특별시 서초구 서초동 1448번지 | 총 146세대 | 분양
- 가 8.8억~11.7억 | 투기과열·분양가상한제 | 특별공급 12/14
- (월) → 1순위 12/15(화) → 2순위 12/17(목) → 당첨발표 12/23
- (수) → 계약 1/4(월)~1/6(수) | 공식접수: 청약홈\n🏛 [공식
-  접수처 (청약홈)]: https://www.applyhome.co.kr/ai/aia/selectAPTLttot
- PblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547\n🔍 [단지
-  분석 & 공고 요약글]: https://search.naver.com/search.naver?query=%
- EC%84%9C%EC%B4%88+%EB%A1%AF%EB%8D%B0%EC%BA%90%EC%8A%AC+%EC%95%84%ED%8A%B8%
- ED%8C%B0%EB%A6%AC%EC%8A%A4+%EC%B2%AD%EC%95%BD\n✦ [개인비서 Blanc 자
- 동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000547&pblancNo=2026000547
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[일반분양] 서초 롯데캐슬 아트팰리스 · 당첨자
-  발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [일반분양] 서초 롯데캐슬 아트팰리스 · 
- 당첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:31f88254-94eb-5786-b1db-51c3de90b32d@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:[🏠] [일반분양] 지웰 엘리움 양주 덕계역(2회차) ·
-  특별공급 접수 (분양가 3.5억)
-DESCRIPTION:💰 [분양가]: 분양가 3.5억\n📋 [단지 요약]: 경
- 기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특
- 별계획구역 복합용지2BL) | 총 240세대 | 분양가 3.5억 | 특
- 별공급 12/28(월) → 1순위 12/29(화) → 2순위 12/30(수) → 당
- 첨발표 1/6(수) → 계약 1/18(월)~1/20(수) | 공식접수: 청약
- 홈\n🏛 [공식 접수처 (청약홈)]: https://www.applyhome.co.kr/ai/a
- ia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000
- 642\n🔍 [단지 분석 & 공고 요약글]: https://search.naver.com/sea
- rch.naver?query=%EC%A7%80%EC%9B%B0+%EC%97%98%EB%A6%AC%EC%9B%80+%EC%96%91%E
- C%A3%BC+%EB%8D%95%EA%B3%84%EC%97%AD%282%ED%9A%8C%EC%B0%A8%29+%EC%B2%AD%EC%
- 95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000642&pblancNo=2026000642
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[일반분양] 지웰 엘리움 양주 덕계역(2회차) · 
- 특별공급 접수 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [일반분양] 지웰 엘리움 양주 덕계역(2회차
- ) · 특별공급 접수 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:00ec5559-0519-5b1d-b7d4-068a7abb2e9d@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:[🏠] [일반분양] 지웰 엘리움 양주 덕계역(2회차) ·
-  1순위 접수 (분양가 3.5억)
-DESCRIPTION:💰 [분양가]: 분양가 3.5억\n📋 [단지 요약]: 경
- 기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특
- 별계획구역 복합용지2BL) | 총 240세대 | 분양가 3.5억 | 특
- 별공급 12/28(월) → 1순위 12/29(화) → 2순위 12/30(수) → 당
- 첨발표 1/6(수) → 계약 1/18(월)~1/20(수) | 공식접수: 청약
- 홈\n🏛 [공식 접수처 (청약홈)]: https://www.applyhome.co.kr/ai/a
- ia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000
- 642\n🔍 [단지 분석 & 공고 요약글]: https://search.naver.com/sea
- rch.naver?query=%EC%A7%80%EC%9B%B0+%EC%97%98%EB%A6%AC%EC%9B%80+%EC%96%91%E
- C%A3%BC+%EB%8D%95%EA%B3%84%EC%97%AD%282%ED%9A%8C%EC%B0%A8%29+%EC%B2%AD%EC%
- 95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000642&pblancNo=2026000642
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[일반분양] 지웰 엘리움 양주 덕계역(2회차) · 1
- 순위 접수 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [일반분양] 지웰 엘리움 양주 덕계역(2회차
- ) · 1순위 접수 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:6fc350bd-4897-5fbd-9273-c4ba19d2baea@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[🏠] [신혼희망타운] 과천주암 C2블록 신혼희망타
@@ -2102,116 +1644,15 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ee673e14-6f6a-5abc-80dc-90ec63f19996@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:[🏠] [공공분양] 의정부법조타운지구 S3블록 공공
- 분양주택 · 당첨자 발표 (분양가 4.5억~5.9억)
-DESCRIPTION:💰 [분양가]: 분양가 4.5억~5.9억\n📋 [단지 요약]
- : 경기도 의정부시 고산동 536번지 일원 의정부법조타운 
- 공공주택지구 내 S3블록 | 총 544세대 | 분양가 4.5억~5.9억 
- | 분양가상한제 | 1순위 12/15(화)~12/16(수) → 2순위 12/17(목
- )~12/18(금) → 당첨발표 1/5(화) → 계약 3/25(목)~3/31(수) | 
- 공식접수: 청약홈\n🏛 [공식 접수처 (청약홈)]: https://www.
- applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000
- 617&pblancNo=2026000617\n🔍 [단지 분석 & 공고 요약글]: https://
- search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EB%B2%95%E
- C%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S3%EB%B8%94%EB%A1%9D+%EA%B3%B5
- %EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD\n✦ [개
- 인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000617&pblancNo=2026000617
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[공공분양] 의정부법조타운지구 S3블록 공공분
- 양주택 · 당첨자 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [공공분양] 의정부법조타운지구 S3블록 공
- 공분양주택 · 당첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:024d9e86-426e-581b-9f7a-81019d97c0ae@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:[🏠] [공공분양] 의정부법조타운지구 S1블록 공공
- 분양주택 · 당첨자 발표 (분양가 4.5억~6.2억)
-DESCRIPTION:💰 [분양가]: 분양가 4.5억~6.2억\n📋 [단지 요약]
- : 경기도 의정부시 고산동 698번지 일원 의정부법조타운 
- 공공주택지구 내 S1블록 | 총 354세대 | 분양가 4.5억~6.2억 
- | 분양가상한제 | 1순위 12/15(화)~12/16(수) → 2순위 12/17(목
- )~12/18(금) → 당첨발표 1/6(수) → 계약 3/25(목)~3/31(수) | 
- 공식접수: 청약홈\n🏛 [공식 접수처 (청약홈)]: https://www.
- applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000
- 621&pblancNo=2026000621\n🔍 [단지 분석 & 공고 요약글]: https://
- search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EB%B2%95%E
- C%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S1%EB%B8%94%EB%A1%9D+%EA%B3%B5
- %EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD\n✦ [개
- 인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000621&pblancNo=2026000621
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[공공분양] 의정부법조타운지구 S1블록 공공분
- 양주택 · 당첨자 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [공공분양] 의정부법조타운지구 S1블록 공
- 공분양주택 · 당첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:d32695a3-732b-5e07-ab14-b580db5c2153@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:[🏠] [일반분양] 지웰 엘리움 양주 덕계역(2회차) ·
-  당첨자 발표 (분양가 3.5억)
-DESCRIPTION:💰 [분양가]: 분양가 3.5억\n📋 [단지 요약]: 경
- 기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특
- 별계획구역 복합용지2BL) | 총 240세대 | 분양가 3.5억 | 특
- 별공급 12/28(월) → 1순위 12/29(화) → 2순위 12/30(수) → 당
- 첨발표 1/6(수) → 계약 1/18(월)~1/20(수) | 공식접수: 청약
- 홈\n🏛 [공식 접수처 (청약홈)]: https://www.applyhome.co.kr/ai/a
- ia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000
- 642\n🔍 [단지 분석 & 공고 요약글]: https://search.naver.com/sea
- rch.naver?query=%EC%A7%80%EC%9B%B0+%EC%97%98%EB%A6%AC%EC%9B%80+%EC%96%91%E
- C%A3%BC+%EB%8D%95%EA%B3%84%EC%97%AD%282%ED%9A%8C%EC%B0%A8%29+%EC%B2%AD%EC%
- 95%BD\n✦ [개인비서 Blanc 자동 비서 구독]
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000642&pblancNo=2026000642
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[일반분양] 지웰 엘리움 양주 덕계역(2회차) · 
- 당첨자 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 [일반분양] 지웰 엘리움 양주 덕계역(2회차
- ) · 당첨자 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:f7a445c0-1637-55ec-a35f-ff31c0c8ca13@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[📈] TSMC 실적 발표 (장 시작 전 (BMO) · 한국시간 당
  일 밤)
 DESCRIPTION:⏰ [발표 시간]: 장 시작 전 (BMO) · 한국시간 당
- 일 밤\n📊 [종목 정보]: TSM FY2026 Q4 | EPS 예상 33.48 | 매출 
- 예상 $1718.66B\n📈 [실적 공시 및 시세 확인]: https://finance.
+ 일 밤\n📊 [종목 정보]: TSM FY2026 Q4 | EPS 예상 33.60 | 매출 
+ 예상 $1729.93B\n📈 [실적 공시 및 시세 확인]: https://finance.
  yahoo.com/quote/TSM/\n✦ [개인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/TSM/
 BEGIN:VALARM
@@ -2227,12 +1668,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8e0367a3-4a01-5549-a4b4-ba6369a311f4@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[📈] 마이크로소프트 실적 발표 (발표 시간 미정)
 DESCRIPTION:⏰ [발표 시간]: 발표 시간 미정\n📊 [종목 정보]
- : MSFT FY2027 Q2 | EPS 예상 4.97 | 매출 예상 $98.63B\n📈 [실적 
+ : MSFT FY2027 Q2 | EPS 예상 4.97 | 매출 예상 $98.60B\n📈 [실적 
  공시 및 시세 확인]: https://finance.yahoo.com/quote/MSFT/\n✦ [개
  인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/MSFT/
@@ -2249,14 +1690,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:53d4159e-3783-529f-8ff3-ef472e7e17c0@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[📈] 메타 실적 발표 (장 마감 후 (AMC) · 한국시간 
  다음날 새벽)
 DESCRIPTION:⏰ [발표 시간]: 장 마감 후 (AMC) · 한국시간 다
  음날 새벽\n📊 [종목 정보]: META FY2026 Q4 | EPS 예상 8.54 | 
- 매출 예상 $76.73B\n📈 [실적 공시 및 시세 확인]: https://fin
+ 매출 예상 $76.72B\n📈 [실적 공시 및 시세 확인]: https://fin
  ance.yahoo.com/quote/META/\n✦ [개인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/META/
 BEGIN:VALARM
@@ -2272,14 +1713,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f6f3d8f8-38c8-5a46-91c4-b38400b8918b@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[📈] 테슬라 실적 발표 (장 마감 후 (AMC) · 한국시
  간 다음날 새벽)
 DESCRIPTION:⏰ [발표 시간]: 장 마감 후 (AMC) · 한국시간 다
  음날 새벽\n📊 [종목 정보]: TSLA FY2026 Q4 | EPS 예상 0.47 | 
- 매출 예상 $29.42B\n📈 [실적 공시 및 시세 확인]: https://fin
+ 매출 예상 $29.40B\n📈 [실적 공시 및 시세 확인]: https://fin
  ance.yahoo.com/quote/TSLA/\n✦ [개인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/TSLA/
 BEGIN:VALARM
@@ -2295,7 +1736,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb5ef3f4-2798-5b6f-a62f-68a754c0687e@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:[📈] ASML 실적 발표 (장 마감 후 (AMC) · 한국시간 다
@@ -2318,7 +1759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:104f32eb-bfd5-5b32-8b40-38e9f80b43d0@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:[📈] 애플 실적 발표 (발표 시간 미정)
@@ -2340,7 +1781,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9e90818e-f13a-57c5-bf94-05651d743f05@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:[📈] AMD 실적 발표 (장 마감 후 (AMC) · 한국시간 다
@@ -2362,37 +1803,15 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2cde5761-8a1b-5b98-ae9c-f59d7264e962@personalassistant
-DTSTAMP:20261221T014418Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-SUMMARY:[📈] ARM 실적 발표 (발표 시간 미정)
-DESCRIPTION:⏰ [발표 시간]: 발표 시간 미정\n📊 [종목 정보]
- : ARM FY2027 Q3 | EPS 예상 0.57 | 매출 예상 $1.56B\n📈 [실적 공
- 시 및 시세 확인]: https://finance.yahoo.com/quote/ARM/\n✦ [개인
- 비서 Blanc 자동 비서 구독]
-URL:https://finance.yahoo.com/quote/ARM/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ARM 실적 발표 D-Day입니다!
-TRIGGER:PT9H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:내일 ARM 실적 발표 예정일입니다.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ed97c2bd-3817-5117-bd01-542c2012de08@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:[📈] 구글(알파벳) 실적 발표 (장 마감 후 (AMC) · 한
  국시간 다음날 새벽)
 DESCRIPTION:⏰ [발표 시간]: 장 마감 후 (AMC) · 한국시간 다
- 음날 새벽\n📊 [종목 정보]: GOOGL FY2026 Q4 | EPS 예상 3.24 | 
- 매출 예상 $146.47B\n📈 [실적 공시 및 시세 확인]: https://fi
+ 음날 새벽\n📊 [종목 정보]: GOOGL FY2026 Q4 | EPS 예상 3.23 | 
+ 매출 예상 $146.43B\n📈 [실적 공시 및 시세 확인]: https://fi
  nance.yahoo.com/quote/GOOGL/\n✦ [개인비서 Blanc 자동 비서 구독
  ]
 URL:https://finance.yahoo.com/quote/GOOGL/
@@ -2409,7 +1828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:115fe585-477c-5911-b270-5025b93dec34@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:[📈] 퀄컴 실적 발표 (발표 시간 미정)
@@ -2430,15 +1849,37 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:2cde5761-8a1b-5b98-ae9c-f59d7264e962@personalassistant
+DTSTAMP:20261222T015643Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[📈] ARM 실적 발표 (발표 시간 미정)
+DESCRIPTION:⏰ [발표 시간]: 발표 시간 미정\n📊 [종목 정보]
+ : ARM FY2027 Q3 | EPS 예상 0.57 | 매출 예상 $1.56B\n📈 [실적 공
+ 시 및 시세 확인]: https://finance.yahoo.com/quote/ARM/\n✦ [개인
+ 비서 Blanc 자동 비서 구독]
+URL:https://finance.yahoo.com/quote/ARM/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ARM 실적 발표 D-Day입니다!
+TRIGGER:PT9H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:내일 ARM 실적 발표 예정일입니다.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fe3f5aae-07f0-5870-b6ee-5b745f65002a@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:[📈] 아마존 실적 발표 (장 마감 후 (AMC) · 한국시
  간 다음날 새벽)
 DESCRIPTION:⏰ [발표 시간]: 장 마감 후 (AMC) · 한국시간 다
  음날 새벽\n📊 [종목 정보]: AMZN FY2026 Q4 | EPS 예상 2.44 | 
- 매출 예상 $249.93B\n📈 [실적 공시 및 시세 확인]: https://fi
+ 매출 예상 $249.94B\n📈 [실적 공시 및 시세 확인]: https://fi
  nance.yahoo.com/quote/AMZN/\n✦ [개인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/AMZN/
 BEGIN:VALARM
@@ -2454,7 +1895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a4ab8ad-1e45-52a1-91d6-d5ab933d950a@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[📈] 엔비디아 실적 발표 (장 마감 후 (AMC) · 한국
@@ -2477,12 +1918,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:30f1358a-90bb-514f-8cd8-fba3fa09bbbc@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:[📈] 브로드컴 실적 발표 (발표 시간 미정)
 DESCRIPTION:⏰ [발표 시간]: 발표 시간 미정\n📊 [종목 정보]
- : AVGO FY2027 Q1 | EPS 예상 4.33 | 매출 예상 $39.46B\n📈 [실적 
+ : AVGO FY2027 Q1 | EPS 예상 4.33 | 매출 예상 $39.49B\n📈 [실적 
  공시 및 시세 확인]: https://finance.yahoo.com/quote/AVGO/\n✦ [개
  인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/AVGO/
@@ -2499,12 +1940,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:05474b32-abf9-5f7f-a48c-d8dfce8a7629@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:[📈] 마이크론 실적 발표 (발표 시간 미정)
 DESCRIPTION:⏰ [발표 시간]: 발표 시간 미정\n📊 [종목 정보]
- : MU FY2027 Q2 | EPS 예상 43.58 | 매출 예상 $69.69B\n📈 [실적 
+ : MU FY2027 Q2 | EPS 예상 44.81 | 매출 예상 $70.20B\n📈 [실적 
  공시 및 시세 확인]: https://finance.yahoo.com/quote/MU/\n✦ [개
  인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/MU/
@@ -2521,12 +1962,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f5b1a3c-2123-5887-b7ab-80ba50fc0d14@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:[📈] TSMC 실적 발표 (발표 시간 미정)
 DESCRIPTION:⏰ [발표 시간]: 발표 시간 미정\n📊 [종목 정보]
- : TSM FY2027 Q1 | EPS 예상 33.94 | 매출 예상 $1749.69B\n📈 [실적
+ : TSM FY2027 Q1 | EPS 예상 34.08 | 매출 예상 $1760.53B\n📈 [실적
   공시 및 시세 확인]: https://finance.yahoo.com/quote/TSM/\n✦ [개
  인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/TSM/
@@ -2543,12 +1984,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:185a2ef8-1862-5aad-9b3f-86422aec58a1@personalassistant
-DTSTAMP:20261221T014418Z
+DTSTAMP:20261222T015643Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:[📈] 테슬라 실적 발표 (발표 시간 미정)
 DESCRIPTION:⏰ [발표 시간]: 발표 시간 미정\n📊 [종목 정보]
- : TSLA FY2027 Q1 | EPS 예상 0.37 | 매출 예상 $26.58B\n📈 [실적 
+ : TSLA FY2027 Q1 | EPS 예상 0.37 | 매출 예상 $26.74B\n📈 [실적 
  공시 및 시세 확인]: https://finance.yahoo.com/quote/TSLA/\n✦ [개
  인비서 Blanc 자동 비서 구독]
 URL:https://finance.yahoo.com/quote/TSLA/
