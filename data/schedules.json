@@ -892,6 +892,36 @@
     "priceWon": 351000000
   },
   {
+    "id": "AF4ACAA5-0C91-50E2-A66E-815954A844D4",
+    "title": "[무순위] 동작 보라매역 프리센트 · 청약 접수",
+    "category": "부동산",
+    "date": "2026-12-29T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 동작구 신대방동 377-1 | 총 2세대 | 분양가 6.6억~6.9억 | 특별공급 12/29(화) → 1순위 12/29(화)~12/30(수) → 당첨발표 1/5(화) → 계약 1/19(화)~1/21(목) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-24T23:52:43Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+    "searchURL": "https://search.naver.com/search.naver?query=%EB%8F%99%EC%9E%91+%EB%B3%B4%EB%9D%BC%EB%A7%A4%EC%97%AD+%ED%94%84%EB%A6%AC%EC%84%BC%ED%8A%B8+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "~12/30(수) · 분양가 6.6억~6.9억",
+    "priceWon": 661000000
+  },
+  {
+    "id": "7A9FE411-F8B5-572E-971B-6730D1BBDC3C",
+    "title": "[무순위] 동작 보라매역 프리센트 · 특별공급 접수",
+    "category": "부동산",
+    "date": "2026-12-29T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 동작구 신대방동 377-1 | 총 2세대 | 분양가 6.6억~6.9억 | 특별공급 12/29(화) → 1순위 12/29(화)~12/30(수) → 당첨발표 1/5(화) → 계약 1/19(화)~1/21(목) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-24T23:52:43Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+    "searchURL": "https://search.naver.com/search.naver?query=%EB%8F%99%EC%9E%91+%EB%B3%B4%EB%9D%BC%EB%A7%A4%EC%97%AD+%ED%94%84%EB%A6%AC%EC%84%BC%ED%8A%B8+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 6.6억~6.9억",
+    "priceWon": 661000000
+  },
+  {
     "id": "00EC5559-0519-5B1D-B7D4-068A7ABB2E9D",
     "title": "[일반분양] 지웰 엘리움 양주 덕계역(2회차) · 1순위 접수",
     "category": "부동산",
@@ -936,6 +966,21 @@
     "priceWon": 787000000
   },
   {
+    "id": "3562F807-77C7-5807-A5F1-AFC613EB2FD8",
+    "title": "[일반분양] 서대문포레스트힐 중앙하이츠 · 특별공급 접수",
+    "category": "부동산",
+    "date": "2027-01-04T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 서대문구 홍은동 322-1 일원 | 총 77세대 | 분양가 5.4억~15.6억 | 투기과열 | 특별공급 1/4(월) → 1순위 1/5(화) → 2순위 1/7(목) → 당첨발표 1/13(수) → 계약 1/25(월)~1/27(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-24T23:52:32Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%ED%9E%90+%EC%A4%91%EC%95%99%ED%95%98%EC%9D%B4%EC%B8%A0+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 5.4억~15.6억",
+    "priceWon": 539000000
+  },
+  {
     "id": "9F6E5E56-E773-586C-B642-729B7730D237",
     "title": "[일반분양] 장안 솔렌시아 아파트 · 1순위 접수",
     "category": "부동산",
@@ -964,6 +1009,36 @@
     "searchURL": "https://search.naver.com/search.naver?query=%EC%9D%98%EC%A0%95%EB%B6%80%EB%B2%95%EC%A1%B0%ED%83%80%EC%9A%B4%EC%A7%80%EA%B5%AC+S3%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
     "timeDetail": "분양가 4.5억~5.9억",
     "priceWon": 447940000
+  },
+  {
+    "id": "F38E7A95-A469-58AF-BEC3-885A7BA6A34E",
+    "title": "[무순위] 동작 보라매역 프리센트 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2027-01-05T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 동작구 신대방동 377-1 | 총 2세대 | 분양가 6.6억~6.9억 | 특별공급 12/29(화) → 1순위 12/29(화)~12/30(수) → 당첨발표 1/5(화) → 계약 1/19(화)~1/21(목) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-24T23:52:43Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+    "searchURL": "https://search.naver.com/search.naver?query=%EB%8F%99%EC%9E%91+%EB%B3%B4%EB%9D%BC%EB%A7%A4%EC%97%AD+%ED%94%84%EB%A6%AC%EC%84%BC%ED%8A%B8+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 6.6억~6.9억",
+    "priceWon": 661000000
+  },
+  {
+    "id": "1D1AECEC-C2B6-590C-A7B6-29DE4084EE73",
+    "title": "[일반분양] 서대문포레스트힐 중앙하이츠 · 1순위 접수",
+    "category": "부동산",
+    "date": "2027-01-05T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 서대문구 홍은동 322-1 일원 | 총 77세대 | 분양가 5.4억~15.6억 | 투기과열 | 특별공급 1/4(월) → 1순위 1/5(화) → 2순위 1/7(목) → 당첨발표 1/13(수) → 계약 1/25(월)~1/27(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-24T23:52:32Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%ED%9E%90+%EC%A4%91%EC%95%99%ED%95%98%EC%9D%B4%EC%B8%A0+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 5.4억~15.6억",
+    "priceWon": 539000000
   },
   {
     "id": "024D9E86-426E-581B-9F7A-81019D97C0AE",
@@ -1037,6 +1112,21 @@
     "linkURL": "https://finance.yahoo.com/quote/TSM/",
     "searchURL": "https://search.naver.com/search.naver?query=TSMC+%EC%8B%A4%EC%A0%81",
     "timeDetail": "장 시작 전 (BMO) · 한국시간 당일 밤"
+  },
+  {
+    "id": "9C3B4F7D-7AF3-5712-AF62-AA055E99BC0D",
+    "title": "[일반분양] 서대문포레스트힐 중앙하이츠 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2027-01-13T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 서대문구 홍은동 322-1 일원 | 총 77세대 | 분양가 5.4억~15.6억 | 투기과열 | 특별공급 1/4(월) → 1순위 1/5(화) → 2순위 1/7(목) → 당첨발표 1/13(수) → 계약 1/25(월)~1/27(수) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-24T23:52:32Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%ED%9E%90+%EC%A4%91%EC%95%99%ED%95%98%EC%9D%B4%EC%B8%A0+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 5.4억~15.6억",
+    "priceWon": 539000000
   },
   {
     "id": "8E0367A3-4A01-5549-A4B4-BA6369A311F4",
