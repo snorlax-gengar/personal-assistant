@@ -24,20 +24,6 @@
     "timeDetail": "공시 완료"
   },
   {
-    "id": "E5CC9529-993E-56F2-B456-5A7A4693F3A5",
-    "title": "아마존 실적 발표",
-    "category": "주식/금융",
-    "date": "2026-10-29T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "AMZN FY2026 Q3 | EPS 예상 2.00 | 매출 예상 $206.36B | EPS 실제 1.89 | 매출 실제 $201.94B (-2.1% 하회)",
-    "source": "finnhub",
-    "createdAt": "2026-11-01T11:37:09Z",
-    "linkURL": "https://finance.yahoo.com/quote/AMZN/",
-    "searchURL": "https://search.naver.com/search.naver?query=%EC%95%84%EB%A7%88%EC%A1%B4+%EC%8B%A4%EC%A0%81",
-    "timeDetail": "발표 완료 · EPS 1.89 (-5.6% 하회)"
-  },
-  {
     "id": "7E023F52-4397-553D-B648-7BBE1BDF6A48",
     "title": "[무순위] 과천 디에트르 퍼스티지(S2BL) · 청약 접수",
     "category": "부동산",
@@ -923,6 +909,21 @@
     "priceWon": 787000000
   },
   {
+    "id": "ABD37F89-7015-53DC-B585-BAA6FEDFF7E7",
+    "title": "[무순위] 청계 노르웨이숲(15차) · 청약 접수",
+    "category": "부동산",
+    "date": "2027-01-04T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 중구 황학동 1756번지 일원 | 총 10세대 | 분양가 7.5억 | 1순위 1/4(월)~1/5(화) → 당첨발표 1/8(금) → 계약 1/14(목)~1/17(일) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-29T02:43:52Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%AD%EA%B3%84+%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%EC%88%B2%2815%EC%B0%A8%29+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "~1/5(화) · 분양가 7.5억",
+    "priceWon": 748260000
+  },
+  {
     "id": "3562F807-77C7-5807-A5F1-AFC613EB2FD8",
     "title": "[일반분양] 서대문포레스트힐 중앙하이츠 · 특별공급 접수",
     "category": "부동산",
@@ -1040,6 +1041,21 @@
     "searchURL": "https://search.naver.com/search.naver?query=%EC%A7%80%EC%9B%B0+%EC%97%98%EB%A6%AC%EC%9B%80+%EC%96%91%EC%A3%BC+%EB%8D%95%EA%B3%84%EC%97%AD%282%ED%9A%8C%EC%B0%A8%29+%EC%B2%AD%EC%95%BD",
     "timeDetail": "분양가 3.5억",
     "priceWon": 351000000
+  },
+  {
+    "id": "D2186244-9362-5C49-AEC6-1249F8BC39F4",
+    "title": "[무순위] 청계 노르웨이숲(15차) · 당첨자 발표",
+    "category": "부동산",
+    "date": "2027-01-08T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "서울특별시 중구 황학동 1756번지 일원 | 총 10세대 | 분양가 7.5억 | 1순위 1/4(월)~1/5(화) → 당첨발표 1/8(금) → 계약 1/14(목)~1/17(일) | 공식접수: 청약홈",
+    "source": "applyhome_remnant",
+    "createdAt": "2026-12-29T02:43:52Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%B2%AD%EA%B3%84+%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%EC%88%B2%2815%EC%B0%A8%29+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 7.5억",
+    "priceWon": 748260000
   },
   {
     "id": "32329201-3376-5C5A-AF62-D0DA45D6C77D",
@@ -1363,6 +1379,34 @@
     "createdAt": "2026-12-27T23:27:07Z",
     "linkURL": "https://finance.yahoo.com/quote/QCOM/",
     "searchURL": "https://search.naver.com/search.naver?query=%ED%80%84%EC%BB%B4+%EC%8B%A4%EC%A0%81",
+    "timeDetail": "발표 시간 미정"
+  },
+  {
+    "id": "91CF7A19-4A56-58BC-8E38-33DB85C3ECFE",
+    "title": "ASML 실적 발표",
+    "category": "주식/금융",
+    "date": "2027-04-28T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "ASML FY2027 Q1 | EPS 예상 13.39 | 매출 예상 $13.63B",
+    "source": "finnhub",
+    "createdAt": "2026-12-29T02:43:58Z",
+    "linkURL": "https://finance.yahoo.com/quote/ASML/",
+    "searchURL": "https://search.naver.com/search.naver?query=ASML+%EC%8B%A4%EC%A0%81",
+    "timeDetail": "발표 시간 미정"
+  },
+  {
+    "id": "F847C121-BCF5-5FAB-9151-88233AFFA656",
+    "title": "애플 실적 발표",
+    "category": "주식/금융",
+    "date": "2027-04-28T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "AAPL FY2027 Q2 | EPS 예상 2.20 | 매출 예상 $126.46B",
+    "source": "finnhub",
+    "createdAt": "2026-12-29T02:43:57Z",
+    "linkURL": "https://finance.yahoo.com/quote/AAPL/",
+    "searchURL": "https://search.naver.com/search.naver?query=%EC%95%A0%ED%94%8C+%EC%8B%A4%EC%A0%81",
     "timeDetail": "발표 시간 미정"
   }
 ]
