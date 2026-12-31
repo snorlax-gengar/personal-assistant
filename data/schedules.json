@@ -886,12 +886,12 @@
     "date": "2026-12-30T03:00:00Z",
     "isCompleted": false,
     "isDDay": true,
-    "memo": "경기도 | 행복주택(신혼희망) | 공고 12/16(수) | 마감 12/30(수) | 상태: 접수중 | 분양가·세부 접수일정은 공고문 확인 | 공식접수: LH청약플러스",
+    "memo": "경기도 | 행복주택(신혼희망) | 공고 12/16(수) | 마감 12/30(수) | 상태: 접수마감 | 분양가·세부 접수일정은 공고문 확인 | 공식접수: LH청약플러스",
     "source": "lh",
     "createdAt": "2026-12-16T10:01:50Z",
     "linkURL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
     "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%BC%EC%B2%9C%EC%A3%BC%EC%95%94+C2%EB%B8%94%EB%A1%9D+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EC%9E%85%EC%A3%BC%EC%9E%90+%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0",
-    "timeDetail": "접수중"
+    "timeDetail": "접수마감"
   },
   {
     "id": "FA135DD4-570C-58B9-94A9-2B17FD119B67",
@@ -1058,6 +1058,36 @@
     "priceWon": 748260000
   },
   {
+    "id": "E8FA3EB5-49A4-5546-AFA7-0902CA2D4246",
+    "title": "[일반분양] 구리갈매역세권 S-1블록 우미 린 더 시그니처 · 특별공급 접수",
+    "category": "부동산",
+    "date": "2027-01-11T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL | 총 734세대 | 분양가 8억~9.1억 | 투기과열·분양가상한제 | 특별공급 1/11(월) → 1순위 1/12(화) → 2순위 1/13(수) → 당첨발표 1/19(화) → 계약 2/1(월)~2/4(목) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-31T00:49:51Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B5%AC%EB%A6%AC%EA%B0%88%EB%A7%A4%EC%97%AD%EC%84%B8%EA%B6%8C+S-1%EB%B8%94%EB%A1%9D+%EC%9A%B0%EB%AF%B8+%EB%A6%B0+%EB%8D%94+%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8억~9.1억",
+    "priceWon": 795000000
+  },
+  {
+    "id": "322F2ECB-FA66-52DB-82A8-C9D1875D8817",
+    "title": "[일반분양] 구리갈매역세권 S-1블록 우미 린 더 시그니처 · 1순위 접수",
+    "category": "부동산",
+    "date": "2027-01-12T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL | 총 734세대 | 분양가 8억~9.1억 | 투기과열·분양가상한제 | 특별공급 1/11(월) → 1순위 1/12(화) → 2순위 1/13(수) → 당첨발표 1/19(화) → 계약 2/1(월)~2/4(목) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-31T00:49:51Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B5%AC%EB%A6%AC%EA%B0%88%EB%A7%A4%EC%97%AD%EC%84%B8%EA%B6%8C+S-1%EB%B8%94%EB%A1%9D+%EC%9A%B0%EB%AF%B8+%EB%A6%B0+%EB%8D%94+%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8억~9.1억",
+    "priceWon": 795000000
+  },
+  {
     "id": "32329201-3376-5C5A-AF62-D0DA45D6C77D",
     "title": "[일반분양] 장안 솔렌시아 아파트 · 당첨자 발표",
     "category": "부동산",
@@ -1100,6 +1130,51 @@
     "searchURL": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%ED%9E%90+%EC%A4%91%EC%95%99%ED%95%98%EC%9D%B4%EC%B8%A0+%EC%B2%AD%EC%95%BD",
     "timeDetail": "분양가 5.4억~15.6억",
     "priceWon": 539000000
+  },
+  {
+    "id": "1F015552-28DF-5EAB-AC03-BF1C0ECE4326",
+    "title": "[일반분양] 구리갈매역세권 S-1블록 우미 린 더 시그니처 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2027-01-19T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL | 총 734세대 | 분양가 8억~9.1억 | 투기과열·분양가상한제 | 특별공급 1/11(월) → 1순위 1/12(화) → 2순위 1/13(수) → 당첨발표 1/19(화) → 계약 2/1(월)~2/4(목) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-31T00:49:51Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B5%AC%EB%A6%AC%EA%B0%88%EB%A7%A4%EC%97%AD%EC%84%B8%EA%B6%8C+S-1%EB%B8%94%EB%A1%9D+%EC%9A%B0%EB%AF%B8+%EB%A6%B0+%EB%8D%94+%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 8억~9.1억",
+    "priceWon": 795000000
+  },
+  {
+    "id": "CE39E3CD-3309-547F-AEB3-A4FE07D86E34",
+    "title": "[공공분양] 고양창릉지구 S-2블록 공공분양주택 · 1순위 접수",
+    "category": "부동산",
+    "date": "2027-01-25T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록 | 총 773세대 | 분양가 6억~8.7억 | 분양가상한제 | 1순위 1/25(월) → 2순위 1/26(화)~1/27(수) → 당첨발표 2/17(수) → 계약 5/17(월)~5/22(토) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-31T00:49:50Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%A0%EC%96%91%EC%B0%BD%EB%A6%89%EC%A7%80%EA%B5%AC+S-2%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 6억~8.7억",
+    "priceWon": 602900000
+  },
+  {
+    "id": "8A329818-C184-58AE-A236-D05B6A3EF72E",
+    "title": "[공공분양] 고양창릉지구 S-2블록 지분적립형 분양주택 · 1순위 접수",
+    "category": "부동산",
+    "date": "2027-01-25T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록 | 총 284세대 | 분양가 6억~8.4억 | 분양가상한제 | 1순위 1/25(월)~1/26(화) → 2순위 1/27(수) → 당첨발표 2/18(목) → 계약 6/16(수)~6/18(금) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-31T00:49:50Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%A0%EC%96%91%EC%B0%BD%EB%A6%89%EC%A7%80%EA%B5%AC+S-2%EB%B8%94%EB%A1%9D+%EC%A7%80%EB%B6%84%EC%A0%81%EB%A6%BD%ED%98%95+%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "~1/26(화) · 분양가 6억~8.4억",
+    "priceWon": 596680000
   },
   {
     "id": "8E0367A3-4A01-5549-A4B4-BA6369A311F4",
@@ -1156,6 +1231,20 @@
     "linkURL": "https://finance.yahoo.com/quote/ASML/",
     "searchURL": "https://search.naver.com/search.naver?query=ASML+%EC%8B%A4%EC%A0%81",
     "timeDetail": "장 마감 후 (AMC) · 한국시간 다음날 새벽"
+  },
+  {
+    "id": "88AA40E0-D605-5FB3-AB92-ED58BFEB1B8D",
+    "title": "[공공분양] 고양창릉 S-2블록 공공분양주택 입주자모집공고 · 접수 마감",
+    "category": "부동산",
+    "date": "2027-01-27T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 | 분양주택 | 공고 12/30(수) | 마감 1/27(수) | 상태: 공고중 | 분양가·세부 접수일정은 공고문 확인 | 공식접수: LH청약플러스",
+    "source": "lh",
+    "createdAt": "2026-12-31T00:50:06Z",
+    "linkURL": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061244&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%A0%EC%96%91%EC%B0%BD%EB%A6%89+S-2%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%9E%85%EC%A3%BC%EC%9E%90%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0",
+    "timeDetail": "공고중"
   },
   {
     "id": "104F32EB-BFD5-5B32-8B40-38E9F80B43D0",
@@ -1240,6 +1329,36 @@
     "linkURL": "https://finance.yahoo.com/quote/AMZN/",
     "searchURL": "https://search.naver.com/search.naver?query=%EC%95%84%EB%A7%88%EC%A1%B4+%EC%8B%A4%EC%A0%81",
     "timeDetail": "장 마감 후 (AMC) · 한국시간 다음날 새벽"
+  },
+  {
+    "id": "7BF86C7A-2692-563E-9BA5-3B3E055E8A05",
+    "title": "[공공분양] 고양창릉지구 S-2블록 공공분양주택 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2027-02-17T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록 | 총 773세대 | 분양가 6억~8.7억 | 분양가상한제 | 1순위 1/25(월) → 2순위 1/26(화)~1/27(수) → 당첨발표 2/17(수) → 계약 5/17(월)~5/22(토) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-31T00:49:50Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%A0%EC%96%91%EC%B0%BD%EB%A6%89%EC%A7%80%EA%B5%AC+S-2%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 6억~8.7억",
+    "priceWon": 602900000
+  },
+  {
+    "id": "C01097FB-AF0C-5A14-B382-6B18FA84DED8",
+    "title": "[공공분양] 고양창릉지구 S-2블록 지분적립형 분양주택 · 당첨자 발표",
+    "category": "부동산",
+    "date": "2027-02-18T03:00:00Z",
+    "isCompleted": false,
+    "isDDay": true,
+    "memo": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록 | 총 284세대 | 분양가 6억~8.4억 | 분양가상한제 | 1순위 1/25(월)~1/26(화) → 2순위 1/27(수) → 당첨발표 2/18(목) → 계약 6/16(수)~6/18(금) | 공식접수: 청약홈",
+    "source": "applyhome",
+    "createdAt": "2026-12-31T00:49:50Z",
+    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655",
+    "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%A0%EC%96%91%EC%B0%BD%EB%A6%89%EC%A7%80%EA%B5%AC+S-2%EB%B8%94%EB%A1%9D+%EC%A7%80%EB%B6%84%EC%A0%81%EB%A6%BD%ED%98%95+%EB%B6%84%EC%96%91%EC%A3%BC%ED%83%9D+%EC%B2%AD%EC%95%BD",
+    "timeDetail": "분양가 6억~8.4억",
+    "priceWon": 596680000
   },
   {
     "id": "7A4AB8AD-1E45-52A1-91D6-D5AB933D950A",
