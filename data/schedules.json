@@ -24,35 +24,6 @@
     "timeDetail": "공시 완료"
   },
   {
-    "id": "7E023F52-4397-553D-B648-7BBE1BDF6A48",
-    "title": "[무순위] 과천 디에트르 퍼스티지(S2BL) · 청약 접수",
-    "category": "부동산",
-    "date": "2026-11-02T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "경기도 과천시 지식정보타운 공공주택지구 S2BL | 총 2세대 | 분양가 8.6억 | 1순위 11/2(월) → 당첨발표 11/5(목) → 계약 11/12(목) | 공식접수: 청약홈",
-    "source": "applyhome_remnant",
-    "createdAt": "2026-11-01T11:37:00Z",
-    "linkURL": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930043&pblancNo=2026930043",
-    "searchURL": "https://search.naver.com/search.naver?query=%EA%B3%BC%EC%B2%9C+%EB%94%94%EC%97%90%ED%8A%B8%EB%A5%B4+%ED%8D%BC%EC%8A%A4%ED%8B%B0%EC%A7%80%28S2BL%29+%EC%B2%AD%EC%95%BD",
-    "timeDetail": "분양가 8.6억",
-    "priceWon": 857150000
-  },
-  {
-    "id": "94CC40FC-AC87-5205-977D-85B280ACCB4E",
-    "title": "애플 실적 발표",
-    "category": "주식/금융",
-    "date": "2026-11-02T03:00:00Z",
-    "isCompleted": false,
-    "isDDay": true,
-    "memo": "AAPL FY2026 Q4 | EPS 예상 2.03 | 매출 예상 $115.66B | EPS 실제 2.10 | 매출 실제 $114.48B (-1.0% 하회)",
-    "source": "finnhub",
-    "createdAt": "2026-11-01T11:37:08Z",
-    "linkURL": "https://finance.yahoo.com/quote/AAPL/",
-    "searchURL": "https://search.naver.com/search.naver?query=%EC%95%A0%ED%94%8C+%EC%8B%A4%EC%A0%81",
-    "timeDetail": "발표 완료 · EPS 2.10 (+3.6% 상회)"
-  },
-  {
     "id": "D738D04B-FF6E-59BF-BD60-F5379692C681",
     "title": "AMD 실적 발표",
     "category": "주식/금융",
